@@ -1,13 +1,14 @@
 # 🎭 Playwright Automation Testing Portfolio
 
-\<p align="center">
-&#x20; \<strong>Modern Web Automation | Functional Testing | API Testing | End-to-End Testing\</strong>
-\</p>
+<div align="center">
 
-\<p align="center">
-&#x20; A collection of real-world automation testing projects built using Playwright and JavaScript.
-\</p>
+### Modern Web Automation | Functional Testing | API Testing | End-to-End Testing
 
+A collection of real-world automation testing projects built using Playwright and JavaScript.
+
+</div>
+
+---
 ---
 
 ## 👨‍💻 About This Repository
